@@ -21,11 +21,11 @@
 <link rel="stylesheet" href="style.css">
 <style>
 /* Student opportunities: desktop menu + compact mobile direct link */
-.hd .cross-mobile{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding-inline:5px;font:700 12px/1.2 var(--b);white-space:nowrap;text-decoration:underline;text-underline-offset:4px;color:inherit}
+.hd .cross-mobile{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;min-height:44px;min-width:76px;padding-inline:9px;border-radius:999px;background:var(--sun);color:var(--navy);font:700 12px/1.2 var(--b);white-space:nowrap;text-decoration:none}.hd .cross-mobile:hover{background:#ffe267}.hd .cross-mobile:active{transform:scale(.97)}
 .hd .nav .cross-nav{display:inline-flex;align-items:center;justify-content:center;border:1px solid currentColor;border-radius:999px;min-height:44px;padding-inline:9px;font:700 14px/1.2 var(--b);white-space:nowrap}
 @media(min-width:1000px){.hd .cross-mobile{display:none}}
 @media(min-width:1000px) and (max-width:1199px){.hd .nav{gap:12px}.hd .nav>a{font-size:13px}.hd .nav .btn{padding-inline:14px}}
-@media(max-width:359px){.hd .cross-mobile{font-size:11px;padding-inline:3px}}
+@media(max-width:359px){.hd .cross-mobile{min-width:74px;font-size:11px;padding-inline:8px}}
 </style>
 <script src="config.js?v=412732f" defer></script>
 <script src="main.js" defer></script>
@@ -39,17 +39,17 @@
   </a>
   <nav class="nav" aria-label="ページ内ナビゲーション">
     <a href="#event">EVENT</a><a href="#about">ABOUT</a><a href="#activities">ACTIVITIES</a><a href="#join">JOIN US</a><a href="#message">MESSAGE</a>
-    <a class="cross-nav" href="https://nrealize6078-hue.github.io/realize-next/" target="_blank" rel="noopener noreferrer" aria-label="学生インターン REALIZE NEXT（新しいタブ）">インターン ↗</a>
+    <a class="cross-nav" href="https://nrealize6078-hue.github.io/realize-next/" target="_blank" rel="noopener noreferrer" aria-label="学生インターン REALIZE NEXT（新しいタブ）">インターン</a>
     <button type="button" class="btn y sm" data-line="header">公式LINEに<wbr>登録する</button>
   </nav>
-  <a class="cross-mobile" href="https://nrealize6078-hue.github.io/realize-next/" target="_blank" rel="noopener noreferrer" aria-label="学生インターン REALIZE NEXT（新しいタブ）">インターン ↗</a>
+  <a class="cross-mobile" href="https://nrealize6078-hue.github.io/realize-next/" target="_blank" rel="noopener noreferrer" aria-label="学生インターン REALIZE NEXT（新しいタブ）">インターン</a>
   <button type="button" class="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <nav class="menu" id="menu" aria-label="スマートフォンメニュー" hidden>
   <a href="#event"><b>EVENT</b>学生未来会議</a>
   <a href="#about"><b>ABOUT</b>団体紹介</a>
   <a href="#activities"><b>ACTIVITIES</b>活動内容</a>
-  <a href="https://nrealize6078-hue.github.io/realize-next/" target="_blank" rel="noopener noreferrer"><b>REALIZE NEXT</b>学生インターン募集 ↗</a>
+  <a href="https://nrealize6078-hue.github.io/realize-next/" target="_blank" rel="noopener noreferrer"><b>REALIZE NEXT</b>学生インターン募集</a>
   <a href="#join"><b>JOIN US</b>参加方法</a>
   <a href="#message"><b>MESSAGE</b>代表メッセージ</a>
   <a href="#faq"><b>FAQ</b>よく<wbr>ある<wbr>質問</a>
