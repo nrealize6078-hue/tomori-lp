@@ -4,5 +4,5 @@ window.TOMORI_CONFIG = {
   ga4MeasurementId: "",   // GA4の測定ID（G-…）。空なら計測タグを読み込まない
   messageVideoUrl: "",    // 承認済み代表メッセージ動画のMP4 URL
   instagramUrl: "",
-  tiktokUrl: ""
+  tiktokUrl: "https://www.tiktok.com/@tomori_students"
 };
