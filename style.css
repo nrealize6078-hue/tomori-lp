@@ -339,3 +339,6 @@ dialog h2{font-size:25px;margin-bottom:14px}dialog .btn{margin-top:22px;width:10
   .hero .micro{margin-top:6px}
 }
 @media(min-width:1100px) and (min-aspect-ratio:5/4){.hero-pic{height:calc(100svh - 224px)}}
+
+/* TOMORI official brand: IGNITION T, adopted 2026-12-25 */
+.logo .brand-wordmark{width:clamp(112px,11.5vw,150px);height:auto;flex-shrink:0}.logo strong{font-size:19px;white-space:nowrap}.hd.solid .logo,.hd.open .logo{color:#171717}
