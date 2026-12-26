@@ -340,5 +340,17 @@ dialog h2{font-size:25px;margin-bottom:14px}dialog .btn{margin-top:22px;width:10
 }
 @media(min-width:1100px) and (min-aspect-ratio:5/4){.hero-pic{height:calc(100svh - 224px)}}
 
+/* 理念：VALUE・名前の由来・締め */
+.val b{color:#fff;font:800 20px/1.5 var(--f);letter-spacing:0}.val b span{font:800 24px/1.2 var(--e)}
+.name{position:relative;z-index:1;display:grid;gap:44px;padding:clamp(80px,9vw,140px) var(--g) 0}
+.name-logo{width:min(100%,460px);justify-self:center}
+.name h3{color:#fff;font-size:clamp(23px,2.4vw,36px)}
+.name dl{display:grid;gap:26px;margin-top:28px}
+.name dt{font:800 clamp(26px,2.6vw,40px)/1.4 var(--f);color:#fff}
+.name dd{margin-top:4px}
+.vow{position:relative;z-index:1;padding:clamp(80px,9vw,140px) var(--g) 24px;text-align:center;font-weight:700}
+.vow>span,.vow strong span{display:block}
+.vow strong{display:block;margin-top:28px;font:800 clamp(31px,5vw,76px)/1.5 var(--f);font-feature-settings:"palt"}
+@media(min-width:900px){.name{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:6vw}.vow>span{display:inline}}
 /* TOMORI official brand: IGNITION T, adopted 2026-12-25 */
 .logo .brand-wordmark{width:clamp(112px,11.5vw,150px);height:auto;flex-shrink:0}.logo strong{font-size:19px;white-space:nowrap}.hd.solid .logo,.hd.open .logo{color:#171717}
